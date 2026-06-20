@@ -206,10 +206,6 @@ class LinkClipboardApp:
         while self.running:
             time.sleep(0.1)
     
-    def handle_double_space(self):
-        if self.links:
-            self.next_batch()
-    
     def on_close(self):
         self.running = False
         # 清理键盘监听器
